@@ -1,0 +1,15 @@
+services:
+  inventario:
+    build: .
+    environment:
+      TERMINALES_ADMIN_USUARIO: ${TERMINALES_ADMIN_USUARIO:-admin}
+      TERMINALES_ADMIN_CONTRASENA: ${TERMINALES_ADMIN_CONTRASENA:?Define la contrasena en .env}
+      SESSION_SECURE_COOKIE: "false"
+      APP_URL: http://127.0.0.1:8080
+    ports:
+      - "127.0.0.1:8080:8080"
+    volumes:
+      - inventario:/data
+
+volumes:
+  inventario:

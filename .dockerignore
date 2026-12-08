@@ -1,0 +1,9 @@
+.git
+.env
+vendor/
+node_modules/
+storage/inventario/
+storage/logs/*
+bootstrap/cache/*.php
+LEEME.md
+compose.yaml
